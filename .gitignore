@@ -1,0 +1,10 @@
+# Real keys live here. Never commit it.
+.env
+.env.*
+!.env.example
+
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+*.pyc
